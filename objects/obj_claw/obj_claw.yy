@@ -3,6 +3,7 @@
   "%Name":"obj_claw",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_claw",
@@ -30,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"claw_clawing",
-    "path":"sprites/claw_clawing/claw_clawing.yy",
+    "name":"claw_idle",
+    "path":"sprites/claw_idle/claw_idle.yy",
   },
   "spriteMaskId":null,
   "visible":true,

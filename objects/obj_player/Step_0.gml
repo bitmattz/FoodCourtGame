@@ -49,8 +49,3 @@ if (abs(axis_x) > 0.2) {
 x += hsp;
 x = clamp(x, 0, room_width - sprite_width);
 
-if keyboard_check_pressed(vk_space){
-	claw.image_speed = 1
-
-}
-
